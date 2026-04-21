@@ -1,0 +1,1184 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KPSE Construction Consultants — Civil &amp; Water Infrastructure Support</title>
+  <meta name="description" content="Tier-1 standard project support for Tier-2 contractors, specialist subcontractors and utilities delivery partners. Drainage, utilities, civil engineering and AMP8 water-industry programmes across the UK." />
+  <meta name="theme-color" content="#B03E3A" />
+
+  <!-- Open Graph -->
+
+  <meta property="og:title" content="KPSE Construction Consultants" />
+  <meta property="og:description" content="Tier-1 delivery. Tier-2 agility. Specialist civil, drainage and utilities consultancy for the UK water industry and AMP8." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://www.kpseconstruction.co.uk" />
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23B03E3A'/%3E%3Ctext x='50' y='68' font-family='Helvetica,Arial,sans-serif' font-size='52' font-weight='900' fill='white' text-anchor='middle'%3EK%3C/text%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700;9..144,900&family=Hanken+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --brand-red:    #B03E3A;
+      --brand-deep:   #8A2F2C;
+      --ink:          #1A1612;
+      --ink-soft:     #3F3A33;
+      --paper:        #F3EEE4;
+      --paper-pure:   #FBF7F0;
+      --concrete:     #7A7571;
+      --rule:         #D8D1C4;
+      --rule-dark:    #B9B1A1;
+
+      --fs-display:   clamp(3rem, 8.5vw, 7.25rem);
+      --fs-h2:        clamp(2rem, 4.4vw, 3.75rem);
+      --fs-h3:        clamp(1.25rem, 1.9vw, 1.5rem);
+      --fs-body:      clamp(1rem, 1.1vw, 1.0625rem);
+      --fs-lead:      clamp(1.15rem, 1.45vw, 1.35rem);
+      --fs-mono:      0.78rem;
+
+      --max:          1440px;
+      --gutter:       clamp(1.25rem, 3vw, 2.5rem);
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    *::selection { background: var(--brand-red); color: var(--paper-pure); }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Hanken Grotesk', system-ui, -apple-system, sans-serif;
+      font-size: var(--fs-body);
+      line-height: 1.55;
+      color: var(--ink);
+      background: var(--paper);
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      overflow-x: hidden;
+      font-feature-settings: "ss01", "cv11";
+    }
+
+    /* subtle paper grain overlay */
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 1;
+      opacity: 0.35;
+      mix-blend-mode: multiply;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.09 0 0 0 0 0.08 0 0 0 0 0.07 0 0 0 0.06 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+    }
+
+    a { color: inherit; text-decoration: none; }
+    img, svg { display: block; max-width: 100%; }
+
+    .wrap {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 0 var(--gutter);
+      position: relative;
+      z-index: 2;
+    }
+
+    .mono {
+      font-family: 'JetBrains Mono', ui-monospace, monospace;
+      font-size: var(--fs-mono);
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--concrete);
+    }
+
+    .serif { font-family: 'Fraunces', Georgia, serif; font-optical-sizing: auto; }
+
+    /* ───────── NAV ───────── */
+    .nav {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 100;
+      background: rgba(243, 238, 228, 0.82);
+      backdrop-filter: saturate(160%) blur(10px);
+      -webkit-backdrop-filter: saturate(160%) blur(10px);
+      border-bottom: 1px solid var(--rule);
+    }
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 1rem var(--gutter);
+      max-width: var(--max);
+      margin: 0 auto;
+    }
+    .brand-mark {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      font-family: 'Hanken Grotesk', sans-serif;
+      font-weight: 800;
+      letter-spacing: -0.01em;
+    }
+    .brand-mark .sq {
+      width: 38px;
+      height: 28px;
+      background: var(--brand-red);
+      color: white;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 14px;
+      font-weight: 900;
+      letter-spacing: 0.02em;
+    }
+    .brand-mark .txt {
+      font-size: 1.05rem;
+      color: var(--ink);
+    }
+    .brand-mark .txt small {
+      display: block;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.6rem;
+      font-weight: 400;
+      letter-spacing: 0.15em;
+      color: var(--concrete);
+      text-transform: uppercase;
+      margin-top: 2px;
+    }
+    .nav-links {
+      display: flex;
+      gap: 2.25rem;
+      align-items: center;
+      font-size: 0.93rem;
+      font-weight: 500;
+    }
+    .nav-links a {
+      position: relative;
+      transition: color 0.2s ease;
+    }
+    .nav-links a::after {
+      content: "";
+      position: absolute;
+      left: 0; right: 0;
+      bottom: -4px;
+      height: 1px;
+      background: var(--brand-red);
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform 0.3s cubic-bezier(.2,.8,.2,1);
+    }
+    .nav-links a:hover { color: var(--brand-red); }
+    .nav-links a:hover::after { transform: scaleX(1); }
+
+    .nav-cta {
+      padding: 0.55rem 1.15rem;
+      background: var(--ink);
+      color: var(--paper-pure) !important;
+      font-size: 0.85rem;
+      font-weight: 600;
+      letter-spacing: 0.01em;
+      transition: background 0.2s ease;
+    }
+    .nav-cta:hover { background: var(--brand-red); }
+    .nav-cta::after { display: none !important; }
+
+    .burger {
+      display: none;
+      width: 28px;
+      height: 22px;
+      position: relative;
+      cursor: pointer;
+      background: none;
+      border: 0;
+    }
+    .burger span {
+      position: absolute;
+      left: 0;
+      width: 100%;
+      height: 2px;
+      background: var(--ink);
+      transition: all 0.3s ease;
+    }
+    .burger span:nth-child(1) { top: 3px; }
+    .burger span:nth-child(2) { top: 10px; }
+    .burger span:nth-child(3) { top: 17px; }
+    .burger.open span:nth-child(1) { top: 10px; transform: rotate(45deg); }
+    .burger.open span:nth-child(2) { opacity: 0; }
+    .burger.open span:nth-child(3) { top: 10px; transform: rotate(-45deg); }
+
+    @media (max-width: 860px) {
+      .nav-links {
+        position: fixed;
+        top: 65px;
+        left: 0; right: 0;
+        background: var(--paper);
+        border-bottom: 1px solid var(--rule);
+        flex-direction: column;
+        gap: 0;
+        align-items: stretch;
+        padding: 0;
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height 0.35s ease;
+      }
+      .nav-links.open { max-height: 500px; }
+      .nav-links a {
+        padding: 1.1rem var(--gutter);
+        border-top: 1px solid var(--rule);
+      }
+      .nav-links a::after { display: none; }
+      .nav-cta {
+        margin: 1rem var(--gutter);
+        text-align: center;
+      }
+      .burger { display: block; }
+    }
+
+    /* ───────── HERO ───────── */
+    .hero {
+      padding: 9rem var(--gutter) 4rem;
+      position: relative;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      max-width: var(--max);
+      margin: 0 auto;
+    }
+
+    .hero-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 1rem;
+      margin-bottom: 3rem;
+      flex-wrap: wrap;
+      border-top: 1px solid var(--rule-dark);
+      padding-top: 1rem;
+    }
+    .hero-meta .left { display: flex; gap: 1.25rem; align-items: baseline; }
+    .hero-meta .dot {
+      width: 7px; height: 7px;
+      background: var(--brand-red);
+      border-radius: 50%;
+      display: inline-block;
+      animation: pulse 2.4s ease-in-out infinite;
+      transform: translateY(-1px);
+    }
+    @keyframes pulse {
+      0%, 100% { opacity: 1; transform: translateY(-1px) scale(1); }
+      50%      { opacity: 0.4; transform: translateY(-1px) scale(1.2); }
+    }
+
+    .hero h1 {
+      font-family: 'Fraunces', Georgia, serif;
+      font-optical-sizing: auto;
+      font-variation-settings: "opsz" 144, "SOFT" 30;
+      font-weight: 500;
+      font-size: var(--fs-display);
+      line-height: 0.95;
+      letter-spacing: -0.035em;
+      color: var(--ink);
+      max-width: 14ch;
+    }
+    .hero h1 em {
+      font-style: italic;
+      color: var(--brand-red);
+      font-weight: 400;
+    }
+    .hero h1 .ampersand {
+      font-style: italic;
+      font-weight: 300;
+      color: var(--brand-red);
+      padding: 0 0.05em;
+    }
+
+    .hero-body {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr;
+      gap: 4rem;
+      margin-top: 3.5rem;
+      align-items: end;
+    }
+    @media (max-width: 860px) {
+      .hero-body { grid-template-columns: 1fr; gap: 2.25rem; }
+    }
+    .hero-lead {
+      font-size: var(--fs-lead);
+      line-height: 1.45;
+      color: var(--ink-soft);
+      max-width: 52ch;
+      font-weight: 400;
+    }
+
+    .hero-ctas {
+      display: flex;
+      flex-direction: column;
+      gap: 0.9rem;
+      align-items: flex-start;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
+      padding: 0.95rem 1.5rem;
+      font-family: 'Hanken Grotesk', sans-serif;
+      font-size: 0.95rem;
+      font-weight: 600;
+      letter-spacing: 0.005em;
+      border: 1px solid var(--ink);
+      background: var(--ink);
+      color: var(--paper-pure);
+      transition: all 0.25s cubic-bezier(.2,.8,.2,1);
+      cursor: pointer;
+    }
+    .btn:hover {
+      background: var(--brand-red);
+      border-color: var(--brand-red);
+      transform: translateY(-2px);
+    }
+    .btn .arr {
+      width: 16px; height: 10px;
+      position: relative;
+      transition: transform 0.25s ease;
+    }
+    .btn .arr::before {
+      content: "";
+      position: absolute;
+      left: 0; top: 50%;
+      width: 100%; height: 1px;
+      background: currentColor;
+    }
+    .btn .arr::after {
+      content: "";
+      position: absolute;
+      right: 0; top: 50%;
+      width: 6px; height: 6px;
+      border-right: 1px solid currentColor;
+      border-top: 1px solid currentColor;
+      transform: translateY(-50%) rotate(45deg);
+    }
+    .btn:hover .arr { transform: translateX(4px); }
+
+    .btn-ghost {
+      background: transparent;
+      color: var(--ink);
+      border-color: var(--rule-dark);
+    }
+    .btn-ghost:hover {
+      color: var(--paper-pure);
+    }
+
+    /* engineering-drawing decorative marks at corners */
+    .corner-mark {
+      position: absolute;
+      width: 14px; height: 14px;
+      pointer-events: none;
+    }
+    .corner-mark::before, .corner-mark::after {
+      content: "";
+      position: absolute;
+      background: var(--brand-red);
+    }
+    .corner-mark::before { left: 0; right: 0; top: 50%; height: 1px; transform: translateY(-50%); }
+    .corner-mark::after  { top: 0; bottom: 0; left: 50%; width: 1px; transform: translateX(-50%); }
+
+    .hero .corner-mark.tr { top: 6.5rem; right: var(--gutter); }
+    .hero .corner-mark.bl { bottom: 4rem; left: var(--gutter); }
+
+    .hero-stat-row {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2rem;
+      margin-top: 4.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--rule-dark);
+    }
+    @media (max-width: 720px) {
+      .hero-stat-row { grid-template-columns: 1fr; gap: 1.25rem; }
+    }
+    .hero-stat {
+      display: flex;
+      flex-direction: column;
+      gap: 0.35rem;
+    }
+    .hero-stat .label { color: var(--concrete); }
+    .hero-stat .val {
+      font-family: 'Fraunces', serif;
+      font-size: clamp(1rem, 1.3vw, 1.15rem);
+      font-weight: 500;
+      color: var(--ink);
+      letter-spacing: -0.005em;
+    }
+
+    /* ───────── SECTION FRAMEWORK ───────── */
+    section { position: relative; z-index: 2; }
+
+    .section {
+      padding: 7rem 0;
+      border-top: 1px solid var(--rule-dark);
+    }
+    @media (max-width: 720px) { .section { padding: 4.5rem 0; } }
+
+    .section-head {
+      display: grid;
+      grid-template-columns: 100px 1fr;
+      gap: 2rem;
+      margin-bottom: 4rem;
+      align-items: baseline;
+    }
+    @media (max-width: 720px) { .section-head { grid-template-columns: 1fr; gap: 0.75rem; margin-bottom: 2.5rem; } }
+
+    .section-num {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.85rem;
+      color: var(--brand-red);
+      letter-spacing: 0.12em;
+    }
+    .section-title {
+      font-family: 'Fraunces', serif;
+      font-optical-sizing: auto;
+      font-variation-settings: "opsz" 120;
+      font-size: var(--fs-h2);
+      line-height: 1.02;
+      letter-spacing: -0.028em;
+      font-weight: 500;
+      max-width: 22ch;
+    }
+    .section-title em { font-style: italic; color: var(--brand-red); font-weight: 400; }
+
+    /* ───────── ABOUT ───────── */
+    .about-grid {
+      display: grid;
+      grid-template-columns: 100px 1fr 1fr;
+      gap: 4rem;
+    }
+    @media (max-width: 960px) {
+      .about-grid { grid-template-columns: 1fr; gap: 2rem; }
+    }
+    .about-label { color: var(--concrete); }
+    .about-grid p {
+      font-size: var(--fs-lead);
+      line-height: 1.55;
+      color: var(--ink-soft);
+    }
+    .about-grid p + p { margin-top: 1.25rem; }
+    .about-grid p strong {
+      color: var(--ink);
+      font-weight: 600;
+    }
+
+    /* ───────── SERVICES (spec-sheet layout) ───────── */
+    .services {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 0;
+      border-top: 1px solid var(--ink);
+    }
+    .service {
+      display: grid;
+      grid-template-columns: 100px 1fr 1.35fr;
+      gap: 2.5rem;
+      padding: 3rem 0;
+      border-bottom: 1px solid var(--rule-dark);
+      align-items: start;
+      position: relative;
+      transition: padding-left 0.4s cubic-bezier(.2,.8,.2,1), background 0.4s ease;
+    }
+    .service::before {
+      content: "";
+      position: absolute;
+      left: 0; top: 0; bottom: 0;
+      width: 0;
+      background: var(--brand-red);
+      transition: width 0.35s cubic-bezier(.2,.8,.2,1);
+    }
+    .service:hover {
+      padding-left: 1.5rem;
+    }
+    .service:hover::before {
+      width: 4px;
+    }
+    @media (max-width: 860px) {
+      .service { grid-template-columns: 1fr; gap: 1rem; padding: 2rem 0; }
+      .service:hover { padding-left: 0; }
+      .service:hover::before { width: 0; }
+    }
+
+    .service-num {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.85rem;
+      color: var(--brand-red);
+      letter-spacing: 0.12em;
+      padding-top: 0.6rem;
+    }
+    .service-title {
+      font-family: 'Fraunces', serif;
+      font-optical-sizing: auto;
+      font-variation-settings: "opsz" 80;
+      font-size: clamp(1.6rem, 2.4vw, 2.15rem);
+      line-height: 1.08;
+      letter-spacing: -0.02em;
+      font-weight: 500;
+      color: var(--ink);
+      max-width: 14ch;
+    }
+    .service-list {
+      list-style: none;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 0.85rem;
+    }
+    .service-list li {
+      display: grid;
+      grid-template-columns: 18px 1fr;
+      gap: 0.75rem;
+      align-items: baseline;
+      color: var(--ink-soft);
+      font-size: 1rem;
+      line-height: 1.45;
+      padding-bottom: 0.85rem;
+      border-bottom: 1px dotted var(--rule-dark);
+    }
+    .service-list li:last-child { border-bottom: 0; padding-bottom: 0; }
+    .service-list li::before {
+      content: "";
+      width: 8px; height: 1px;
+      background: var(--brand-red);
+      margin-top: 0.7em;
+    }
+
+    /* ───────── MANIFESTO (inverted section) ───────── */
+    .manifesto {
+      background: var(--ink);
+      color: var(--paper-pure);
+      position: relative;
+      overflow: hidden;
+      padding: 8rem 0;
+      border-top: 0;
+    }
+    .manifesto::before {
+      content: "";
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 4px;
+      background: var(--brand-red);
+    }
+    @media (max-width: 720px) { .manifesto { padding: 5rem 0; } }
+
+    .manifesto .section-head { margin-bottom: 4.5rem; }
+    .manifesto .section-num { color: var(--brand-red); }
+    .manifesto .section-title { color: var(--paper-pure); max-width: 20ch; }
+    .manifesto .section-title em { color: var(--brand-red); }
+
+    .sector-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 0;
+      border-top: 1px solid rgba(255, 255, 255, 0.18);
+    }
+    @media (max-width: 960px) { .sector-grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 520px) { .sector-grid { grid-template-columns: 1fr; } }
+
+    .sector {
+      padding: 2.5rem 1.75rem 2.5rem 0;
+      border-right: 1px solid rgba(255, 255, 255, 0.18);
+      position: relative;
+      transition: background 0.3s ease;
+    }
+    .sector:last-child { border-right: 0; }
+    @media (max-width: 960px) {
+      .sector { border-right: 0; padding: 2rem 0; border-bottom: 1px solid rgba(255, 255, 255, 0.18); }
+      .sector:nth-child(2n) { padding-left: 1.5rem; border-left: 1px solid rgba(255, 255, 255, 0.18); margin-left: -1px; }
+    }
+    .sector .n {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.72rem;
+      color: var(--brand-red);
+      letter-spacing: 0.12em;
+      margin-bottom: 1.5rem;
+      display: block;
+    }
+    .sector h4 {
+      font-family: 'Fraunces', serif;
+      font-weight: 400;
+      font-size: clamp(1.2rem, 1.8vw, 1.45rem);
+      line-height: 1.15;
+      letter-spacing: -0.015em;
+      color: var(--paper-pure);
+    }
+
+    .manifesto-closer {
+      margin-top: 4.5rem;
+      padding-top: 2.5rem;
+      border-top: 1px solid rgba(255, 255, 255, 0.18);
+      display: grid;
+      grid-template-columns: 100px 1fr;
+      gap: 2rem;
+      align-items: baseline;
+    }
+    @media (max-width: 720px) { .manifesto-closer { grid-template-columns: 1fr; } }
+    .manifesto-closer .label {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: rgba(255, 255, 255, 0.5);
+    }
+    .manifesto-closer p {
+      font-family: 'Fraunces', serif;
+      font-weight: 300;
+      font-size: clamp(1.35rem, 2.1vw, 1.85rem);
+      line-height: 1.32;
+      letter-spacing: -0.015em;
+      color: var(--paper-pure);
+      max-width: 36ch;
+    }
+    .manifesto-closer em { color: var(--brand-red); font-style: italic; }
+
+    /* ───────── APPROACH / PRINCIPLES ───────── */
+    .principles {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 3rem;
+      margin-top: 1rem;
+    }
+    @media (max-width: 860px) { .principles { grid-template-columns: 1fr; gap: 2rem; } }
+    .principle {
+      border-top: 2px solid var(--ink);
+      padding-top: 1.5rem;
+    }
+    .principle .num {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.78rem;
+      color: var(--brand-red);
+      letter-spacing: 0.12em;
+      display: block;
+      margin-bottom: 1rem;
+    }
+    .principle h3 {
+      font-family: 'Fraunces', serif;
+      font-weight: 500;
+      font-size: clamp(1.35rem, 1.9vw, 1.6rem);
+      letter-spacing: -0.02em;
+      line-height: 1.1;
+      margin-bottom: 0.85rem;
+      color: var(--ink);
+    }
+    .principle p {
+      color: var(--ink-soft);
+      font-size: 1rem;
+      line-height: 1.55;
+    }
+
+    /* ───────── CONTACT ───────── */
+    .contact {
+      padding: 8rem 0 7rem;
+      border-top: 1px solid var(--rule-dark);
+    }
+    @media (max-width: 720px) { .contact { padding: 5rem 0; } }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4rem;
+      align-items: end;
+    }
+    @media (max-width: 860px) { .contact-grid { grid-template-columns: 1fr; gap: 2.5rem; } }
+
+    .contact h2 {
+      font-family: 'Fraunces', serif;
+      font-optical-sizing: auto;
+      font-variation-settings: "opsz" 144;
+      font-size: clamp(2.5rem, 6vw, 5.25rem);
+      line-height: 0.98;
+      letter-spacing: -0.035em;
+      font-weight: 500;
+      color: var(--ink);
+      max-width: 12ch;
+    }
+    .contact h2 em { font-style: italic; color: var(--brand-red); font-weight: 400; }
+
+    .contact-details {
+      display: flex;
+      flex-direction: column;
+      gap: 2.25rem;
+    }
+    .contact-block .label {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.75rem;
+      color: var(--concrete);
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      display: block;
+      margin-bottom: 0.4rem;
+    }
+    .contact-block a,
+    .contact-block .val {
+      font-family: 'Fraunces', serif;
+      font-weight: 400;
+      font-size: clamp(1.3rem, 2vw, 1.55rem);
+      letter-spacing: -0.01em;
+      color: var(--ink);
+      transition: color 0.2s ease;
+      border-bottom: 1px solid transparent;
+    }
+    .contact-block a:hover {
+      color: var(--brand-red);
+      border-bottom-color: var(--brand-red);
+    }
+
+    /* ───────── FOOTER ───────── */
+    .foot {
+      background: var(--ink);
+      color: rgba(255, 255, 255, 0.7);
+      padding: 3rem 0 2rem;
+      position: relative;
+    }
+    .foot::before {
+      content: "";
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 4px;
+      background: var(--brand-red);
+    }
+    .foot-top {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 2rem;
+      align-items: start;
+      padding-bottom: 2rem;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    }
+    @media (max-width: 720px) { .foot-top { grid-template-columns: 1fr; } }
+
+    .foot-brand {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+    }
+    .foot-brand .sq {
+      background: var(--brand-red);
+      color: white;
+      width: 52px; height: 36px;
+      display: inline-flex;
+      align-items: center; justify-content: center;
+      font-family: 'Hanken Grotesk', sans-serif;
+      font-weight: 900;
+      letter-spacing: 0.02em;
+      font-size: 15px;
+    }
+    .foot-brand .txt {
+      font-family: 'Hanken Grotesk', sans-serif;
+      font-weight: 800;
+      font-size: 1.1rem;
+      color: var(--paper-pure);
+    }
+    .foot-brand .txt small {
+      display: block;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.65rem;
+      font-weight: 400;
+      letter-spacing: 0.15em;
+      color: rgba(255, 255, 255, 0.5);
+      text-transform: uppercase;
+      margin-top: 2px;
+    }
+
+    .foot-nav {
+      display: flex;
+      gap: 2rem;
+      font-size: 0.9rem;
+      font-weight: 500;
+    }
+    .foot-nav a { color: rgba(255, 255, 255, 0.75); transition: color 0.2s ease; }
+    .foot-nav a:hover { color: var(--brand-red); }
+
+    .foot-bottom {
+      margin-top: 1.75rem;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 1rem;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.72rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: rgba(255, 255, 255, 0.45);
+    }
+
+    /* ───────── REVEAL ───────── */
+    .reveal {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 0.8s ease, transform 0.8s cubic-bezier(.2,.8,.2,1);
+    }
+    .reveal.in {
+      opacity: 1;
+      transform: none;
+    }
+    .reveal.delay-1 { transition-delay: 0.08s; }
+    .reveal.delay-2 { transition-delay: 0.16s; }
+    .reveal.delay-3 { transition-delay: 0.24s; }
+    .reveal.delay-4 { transition-delay: 0.32s; }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.001ms !important;
+        transition-duration: 0.001ms !important;
+      }
+      .reveal { opacity: 1; transform: none; }
+    }
+  </style>
+
+</head>
+
+<body>
+
+  <!-- ════════ NAV ════════ -->
+
+  <nav class="nav" aria-label="Primary">
+    <div class="nav-inner">
+      <a href="#top" class="brand-mark" aria-label="KPSE Construction, home">
+        <span class="sq">K</span>
+        <span class="txt">
+          KPSE
+          <small>Construction</small>
+        </span>
+      </a>
+
+
+  <button class="burger" aria-label="Toggle navigation" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+
+  <div class="nav-links" id="nav-links">
+    <a href="#about">What We Do</a>
+    <a href="#services">Services</a>
+    <a href="#sectors">Sectors</a>
+    <a href="#approach">Approach</a>
+    <a href="#contact" class="nav-cta">Get in touch →</a>
+  </div>
+</div>
+
+
+  </nav>
+
+  <!-- ════════ HERO ════════ -->
+
+  <header id="top" class="hero">
+    <span class="corner-mark tr" aria-hidden="true"></span>
+    <span class="corner-mark bl" aria-hidden="true"></span>
+
+
+<div class="hero-meta reveal">
+  <div class="left">
+    <span class="mono"><span class="dot"></span>&nbsp;&nbsp;KPSE / 00</span>
+    <span class="mono">Civil · Drainage · Utilities</span>
+  </div>
+  <span class="mono">United Kingdom &nbsp;·&nbsp; Est. 2024</span>
+</div>
+
+<h1 class="reveal delay-1">
+  Tier-one delivery, <em>tier-two</em> agility.
+</h1>
+
+<div class="hero-body">
+  <p class="hero-lead reveal delay-2">
+    KPSE Construction Consultants provides Tier-1 standard project support to Tier-2 contractors, specialist subcontractors, and utilities delivery partners working across UK civil engineering and infrastructure — with particular depth in drainage, utilities, and AMP8 water-industry programmes.
+  </p>
+
+  <div class="hero-ctas reveal delay-3">
+    <a href="#services" class="btn">Explore Services <span class="arr" aria-hidden="true"></span></a>
+    <a href="#contact" class="btn btn-ghost">Start a conversation <span class="arr" aria-hidden="true"></span></a>
+  </div>
+</div>
+
+<div class="hero-stat-row reveal delay-4">
+  <div class="hero-stat">
+    <span class="mono label">Sector Focus</span>
+    <span class="val">Water, drainage &amp; utilities infrastructure</span>
+  </div>
+  <div class="hero-stat">
+    <span class="mono label">Engagement Model</span>
+    <span class="val">Agent / contractor-style, short or long-term</span>
+  </div>
+  <div class="hero-stat">
+    <span class="mono label">Standard</span>
+    <span class="val">Tier-1 delivery benchmarks throughout</span>
+  </div>
+</div>
+
+
+  </header>
+
+  <!-- ════════ ABOUT / WHAT WE DO ════════ -->
+
+  <section id="about" class="section">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="section-num">01 / WHAT WE DO</span>
+        <h2 class="section-title">Bridging delivery and the <em>complexity</em> of modern infrastructure.</h2>
+      </div>
+
+
+  <div class="about-grid">
+    <span class="mono about-label reveal">[ REMIT ]</span>
+    <div class="reveal delay-1">
+      <p>
+        We bridge the gap between <strong>operational delivery</strong> and the increasingly complex commercial, technical, and compliance requirements of modern infrastructure projects — particularly within drainage, utilities, and civil engineering works supporting the UK water industry and AMP8 programmes.
+      </p>
+    </div>
+    <div class="reveal delay-2">
+      <p>
+        Our team delivers <strong>practical, experienced support</strong> across the full lifecycle of infrastructure projects — from tender stage through to on-site delivery. The service mix reflects how contractors actually win, mobilise and deliver work, not how consultants like to package it.
+      </p>
+    </div>
+  </div>
+</div>
+
+
+  </section>
+
+  <!-- ════════ SERVICES ════════ -->
+
+  <section id="services" class="section">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="section-num">02 / OUR SERVICES</span>
+        <h2 class="section-title">Tender to handover, <em>end to end.</em></h2>
+      </div>
+
+
+  <div class="services">
+
+    <!-- 01 Pre-Construction -->
+    <article class="service reveal">
+      <span class="service-num">S—01</span>
+      <h3 class="service-title">Pre-Construction &amp; Tender Support</h3>
+      <ul class="service-list">
+        <li><span>ITT and bid preparation</span></li>
+        <li><span>Estimating and commercial submission support</span></li>
+        <li><span>Technical responses and methodology development</span></li>
+        <li><span>Programme development and tender documentation</span></li>
+      </ul>
+    </article>
+
+    <!-- 02 HSE -->
+    <article class="service reveal">
+      <span class="service-num">S—02</span>
+      <h3 class="service-title">Health, Safety &amp; Compliance</h3>
+      <ul class="service-list">
+        <li><span>Risk Assessments and Method Statements (RAMS) prepared by qualified H&amp;S advisors</span></li>
+        <li><span>Construction phase documentation</span></li>
+        <li><span>Compliance support aligned with Tier-1 contractor requirements</span></li>
+      </ul>
+    </article>
+
+    <!-- 03 Engineering -->
+    <article class="service reveal">
+      <span class="service-num">S—03</span>
+      <h3 class="service-title">Engineering &amp; Technical Services</h3>
+      <ul class="service-list">
+        <li><span>Engineering design and technical input</span></li>
+        <li><span>CAD drawings and construction detailing</span></li>
+        <li><span>Setting out and site engineering support</span></li>
+      </ul>
+    </article>
+
+    <!-- 04 Lifting -->
+    <article class="service reveal">
+      <span class="service-num">S—04</span>
+      <h3 class="service-title">Lifting Operations</h3>
+      <ul class="service-list">
+        <li><span>Lift plan production by qualified A61 Appointed Persons</span></li>
+        <li><span>Lifting strategy and coordination</span></li>
+      </ul>
+    </article>
+
+    <!-- 05 Project & Contract -->
+    <article class="service reveal">
+      <span class="service-num">S—05</span>
+      <h3 class="service-title">Project &amp; Contract Management</h3>
+      <ul class="service-list">
+        <li><span>Experienced site and project management support</span></li>
+        <li><span>Contract or package management delivered in an Agent / Contractor-style arrangement</span></li>
+        <li><span>Short-term or long-term project placements</span></li>
+      </ul>
+    </article>
+
+  </div>
+</div>
+
+
+  </section>
+
+  <!-- ════════ MANIFESTO / SECTORS ════════ -->
+
+  <section id="sectors" class="manifesto">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="section-num">03 / BUILT FOR INFRASTRUCTURE</span>
+        <h2 class="section-title">Structured around how contractors actually <em>deliver</em>.</h2>
+      </div>
+
+
+  <div class="sector-grid">
+    <div class="sector reveal">
+      <span class="n">01</span>
+      <h4>Drainage&nbsp;Infrastructure</h4>
+    </div>
+    <div class="sector reveal delay-1">
+      <span class="n">02</span>
+      <h4>Utilities Installation</h4>
+    </div>
+    <div class="sector reveal delay-2">
+      <span class="n">03</span>
+      <h4>Civil Engineering Projects</h4>
+    </div>
+    <div class="sector reveal delay-3">
+      <span class="n">04</span>
+      <h4>Water&nbsp;Industry &amp; AMP8&nbsp;Frameworks</h4>
+    </div>
+  </div>
+
+  <div class="manifesto-closer reveal">
+    <span class="label">Operating&nbsp;Principle</span>
+    <p>
+      Our approach combines <em>Tier-1 delivery standards</em> with the agility required by Tier-2 contractors and specialist subcontractors — ensuring projects remain compliant, commercially sound, and technically robust.
+    </p>
+  </div>
+</div>
+
+
+  </section>
+
+  <!-- ════════ APPROACH / PRINCIPLES ════════ -->
+
+  <section id="approach" class="section">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="section-num">04 / APPROACH</span>
+        <h2 class="section-title">Three things we <em>do not</em> compromise on.</h2>
+      </div>
+
+
+  <div class="principles">
+    <div class="principle reveal">
+      <span class="num">P—01</span>
+      <h3>Commercially sound</h3>
+      <p>We treat the commercial position of every package as seriously as the technical one. Estimates, variations, and contract mechanics are handled by people who understand how Tier-1 frameworks price and pay.</p>
+    </div>
+    <div class="principle reveal delay-1">
+      <span class="num">P—02</span>
+      <h3>Technically robust</h3>
+      <p>Methodology, temporary works, CAD detailing and lifting plans are produced by qualified practitioners — not pulled from a template library. The deliverables have to stand up on site.</p>
+    </div>
+    <div class="principle reveal delay-2">
+      <span class="num">P—03</span>
+      <h3>Compliant by default</h3>
+      <p>RAMS, construction phase documentation and HSE processes are written to Tier-1 contractor expectations, because that is the bar our clients are measured against when they deliver for principal contractors.</p>
+    </div>
+  </div>
+</div>
+
+
+  </section>
+
+  <!-- ════════ CONTACT ════════ -->
+
+  <section id="contact" class="contact">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="section-num">05 / CONTACT</span>
+        <h2 class="section-title">Short note. <em>Quick reply.</em></h2>
+      </div>
+
+
+  <div class="contact-grid">
+    <div class="reveal">
+      <p class="hero-lead" style="max-width: 38ch;">
+        Bid deadline, mobilisation squeeze, or an AMP8 package that needs a tier-one-grade hand on it? Drop us a line with the scope and dates — we will come back to you.
+      </p>
+    </div>
+
+    <div class="contact-details reveal delay-1">
+      <div class="contact-block">
+        <span class="label">Email</span>
+        <a href="mailto:info@kpseconstruction.co.uk">info@kpseconstruction.co.uk</a>
+      </div>
+      <div class="contact-block">
+        <span class="label">Web</span>
+        <a href="https://www.kpseconstruction.co.uk">www.kpseconstruction.co.uk</a>
+      </div>
+      <div class="contact-block">
+        <span class="label">Location</span>
+        <span class="val">United Kingdom</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+  </section>
+
+  <!-- ════════ FOOTER ════════ -->
+
+  <footer class="foot">
+    <div class="wrap">
+      <div class="foot-top">
+        <div class="foot-brand">
+          <span class="sq">KPSE</span>
+          <span class="txt">
+            KPSE Construction Ltd
+            <small>Consultants to the UK infrastructure sector</small>
+          </span>
+        </div>
+        <nav class="foot-nav" aria-label="Footer">
+          <a href="#about">What We Do</a>
+          <a href="#services">Services</a>
+          <a href="#sectors">Sectors</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+      <div class="foot-bottom">
+        <span>©️ <span id="yr"></span> KPSE Construction Ltd · All rights reserved</span>
+        <span>Registered in England &amp; Wales</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // mobile nav
+    const burger = document.querySelector('.burger');
+    const links  = document.getElementById('nav-links');
+    burger.addEventListener('click', () => {
+      const open = links.classList.toggle('open');
+      burger.classList.toggle('open', open);
+      burger.setAttribute('aria-expanded', open);
+    });
+    // close on link click
+    links.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+      links.classList.remove('open');
+      burger.classList.remove('open');
+      burger.setAttribute('aria-expanded', 'false');
+    }));
+
+    // reveal on scroll
+    const io = new IntersectionObserver(entries => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          e.target.classList.add('in');
+          io.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+    document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+    // year
+    document.getElementById('yr').textContent = new Date().getFullYear();
+  </script>
+
+</body>
+</html>
